@@ -24,4 +24,3 @@ class Gelistirici:
 
 ben = Gelistirici()
 ben.selam_ver()
-
